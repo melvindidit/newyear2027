@@ -1,0 +1,10 @@
+{
+  "description": "An interactive New Year greeting invites visitors to light three stars, spark a fireworks celebration, and reveal heartfelt wishes from Reeba & Melvin.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
